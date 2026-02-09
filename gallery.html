@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+
+<h1 class="title">✨ My Gallery</h1>
+
+<div class="filters">
+  <button onclick="filterImages('all')">All</button>
+  <button onclick="filterImages('nature')">Nature</button>
+  <button onclick="filterImages('random')">Random</button>
+  <button onclick="filterImages('tech')">Tech</button>
+  <button onclick="filterImages('animals')">Animals</button>
+</div>
+
+<div class="gallery">
+  <!-- Nature -->
+  <img src="https://picsum.photos/id/1015/500/400" class="nature" onclick="openLightbox(this)">
+  <img src="https://picsum.photos/id/1020/500/400" class="nature" onclick="openLightbox(this)">
+  <img src="https://picsum.photos/id/1039/500/400" class="nature" onclick="openLightbox(this)">
+
+  <!-- City -->
+  <!-- City -->
+<img src="https://picsum.photos/id/1031/500/400" class="random" onclick="openLightbox(this)">
+<img src="https://picsum.photos/id/1049/500/400" class="random" onclick="openLightbox(this)">
+<img src="https://picsum.photos/id/1050/500/400" class="random" onclick="openLightbox(this)">
+
+  <!-- Tech -->
+  <img src="https://picsum.photos/id/180/500/400" class="tech" onclick="openLightbox(this)">
+  <img src="https://picsum.photos/id/1/500/400" class="tech" onclick="openLightbox(this)">
+  <img src="https://picsum.photos/id/96/500/400" class="tech" onclick="openLightbox(this)">
+
+  <!-- Animals -->
+  <img src="https://picsum.photos/id/237/500/400" class="animals" onclick="openLightbox(this)">
+  <img src="https://picsum.photos/id/433/500/400" class="animals" onclick="openLightbox(this)">
+  <img src="https://picsum.photos/id/219/500/400" class="animals" onclick="openLightbox(this)">
+</div>
+
+<div class="lightbox" id="lightbox">
+  <span class="close" onclick="closeLightbox()">×</span>
+  <img id="lightbox-img">
+  <button onclick="prevImg()">❮</button>
+  <button onclick="nextImg()">❯</button>
+</div>
+
+<script src="gallery.js"></script>
+</body>
+</html>
